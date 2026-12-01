@@ -1,0 +1,38 @@
+SELECT *
+FROM Restaurants osszes etterem kislistazasa
+
+SELECT *
+FROM Restaurants
+WHERE Name LIKE '??' kereses nev alapjan
+
+SELECT *
+FROM Restaurants
+WHERE City = ??? varos alapjan
+
+SELECT *
+FROM Restaurants
+WHERE AveragePrice <= ?? ar alapjan szures
+
+
+SELECT *
+FROM Restaurants
+WHERE HasVeganOptions = 1 vegan opcio alapjan 
+
+SELECT *
+FROM Restaurants
+WHERE HasGlutenFreeOptions = 1 glutenmentes opciok
+
+
+SELECT *
+FROM Restaurants
+WHERE HasDelivery = 1 van hazhozszallitas
+
+SELECT * FROM Restaurants
+WHERE City = ??
+AND AveragePrice <= ??
+AND HasVeganOptions = 1  tobb feltetel egyszerre
+
+SELECT City, COUNT(*) AS EtteremDarab
+FROM Restaurants
+GROUP BY City ettermek szama varosonkent
+
